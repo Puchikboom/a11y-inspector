@@ -1,0 +1,1 @@
+{"name":"a11y-inspector","version":"0.1.0","private":true,"type":"module","scripts":{"test":"node --test tests/inspector.test.ts","audit":"node inspector.ts"},"dependencies":{"@axe-core/playwright":"4.10.2","playwright":"1.51.1"}}
